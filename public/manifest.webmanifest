@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Insan Space — Coffee, Coworking & Event Space",
+  "short_name": "Insan Space",
+  "description": "Coffee, coworking, dan event space di Bekasi Selatan.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f5fa",
+  "theme_color": "#12407c",
+  "icons": [
+    { "src": "/images/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
